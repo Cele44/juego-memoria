@@ -1,0 +1,125 @@
+/* Estilos principales del juego - REDUCIDO */
+
+.memory-game {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+}
+
+.game-header {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 1rem 1.5rem;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.back-button {
+  background: #f5f5f5;
+  border: 1px solid #e0e0e0;
+  color: #666;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  background: #e8e8e8;
+  border-color: #ccc;
+  transform: translateY(-1px);
+}
+
+.game-header h1 {
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+  text-align: center;
+  flex: 1;
+}
+
+.level-indicator {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.game-main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+/* Tablero del juego */
+.game-board {
+  display: grid;
+  gap: 0.8rem;
+  max-width: 600px;
+  margin: 0 auto;
+  aspect-ratio: 4 / 3;
+  min-height: 350px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .memory-game {
+    font-size: 13px;
+  }
+
+  .game-header {
+    padding: 0.8rem 1rem;
+  }
+
+  .header-content {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .back-button {
+    align-self: flex-start;
+  }
+
+  .level-indicator {
+    align-self: flex-end;
+  }
+
+  .game-main {
+    padding: 1rem 0.5rem;
+  }
+
+  .game-board {
+    gap: 0.6rem;
+    max-width: 95vw;
+    min-height: 280px;
+  }
+}
+
+@media (max-width: 480px) {
+  .memory-game {
+    font-size: 12px;
+  }
+
+  .game-header {
+    padding: 0.6rem 0.8rem;
+  }
+
+  .game-board {
+    gap: 0.5rem;
+    min-height: 240px;
+  }
+}

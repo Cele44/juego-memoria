@@ -1,0 +1,125 @@
+/* Estilos para las cartas de memoria - CORREGIDO */
+
+.memory-card-container {
+  perspective: 1000px;
+}
+
+.memory-card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+  cursor: pointer;
+  min-height: 90px;
+}
+
+/* Cuando la carta está volteada */
+.memory-card.flipped {
+  transform: rotateY(180deg);
+}
+
+/* Animación cuando se encuentra un par */
+.memory-card.matched {
+  animation: pulse 0.6s ease-in-out;
+}
+
+/* Frente y reverso de la carta */
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+  transition: box-shadow 0.3s ease;
+}
+
+/* Frente de la carta */
+.card-front {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Patrón decorativo en el frente */
+.card-pattern {
+  width: 60%;
+  height: 60%;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  position: relative;
+}
+
+.card-pattern::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 16px;
+  height: 16px;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+}
+
+/* Reverso de la carta */
+.card-back {
+  background: white;
+  transform: rotateY(180deg);
+}
+
+/* Imagen dentro de la carta */
+.card-image {
+  width: 65%;
+  height: 65%;
+  object-fit: contain;
+}
+
+/* Efecto hover CORREGIDO - Solo sombra, sin movimiento */
+.memory-card:hover .card-front,
+.memory-card:hover .card-back {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+  /* REMOVIDO: transform: translateY(-1px); */
+}
+
+/* Animación de pulso para cartas emparejadas */
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1) rotateY(180deg);
+  }
+  50% {
+    transform: scale(1.05) rotateY(180deg);
+  }
+}
+
+/* Responsive para cartas */
+@media (max-width: 768px) {
+  .memory-card {
+    min-height: 80px;
+  }
+
+  .card-image {
+    width: 60%;
+    height: 60%;
+  }
+}
+
+@media (max-width: 480px) {
+  .memory-card {
+    min-height: 70px;
+  }
+
+  .card-pattern {
+    width: 55%;
+    height: 55%;
+  }
+
+  .card-image {
+    width: 55%;
+    height: 55%;
+  }
+}

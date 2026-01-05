@@ -1,0 +1,157 @@
+/* Estilos para el modal de victoria - AGRANDADO */
+
+.victory-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.victory-modal {
+  background: white;
+  padding: 3rem; /* Más padding */
+  border-radius: 24px; /* Bordes más redondeados */
+  text-align: center;
+  max-width: 500px; /* Modal más ancho */
+  width: 100%;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.4); /* Sombra más grande */
+  animation: modalSlideIn 0.3s ease-out;
+}
+
+.victory-modal h2 {
+  color: #333;
+  margin-bottom: 1.5rem; /* Más espacio */
+  font-size: 2.5rem; /* Título más grande */
+  font-weight: 700;
+}
+
+.victory-modal p {
+  color: #666;
+  margin-bottom: 2.5rem; /* Más espacio */
+  font-size: 1.2rem; /* Texto más grande */
+}
+
+.victory-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem; /* Más espacio entre estadísticas */
+  margin-bottom: 3rem; /* Más espacio abajo */
+}
+
+.victory-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0; /* Más padding */
+  border-bottom: 2px solid #eee; /* Borde más grueso */
+  font-size: 1.1rem; /* Texto más grande */
+}
+
+.victory-stat:last-child {
+  border-bottom: none;
+}
+
+.victory-stat span {
+  font-weight: 600; /* Texto más grueso */
+}
+
+.stars {
+  display: flex;
+  gap: 0.5rem; /* Más espacio entre estrellas */
+}
+
+.star {
+  width: 24px; /* Estrellas más grandes */
+  height: 24px;
+}
+
+.restart-button {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 1.2rem 2.5rem; /* Botón más grande */
+  border-radius: 16px; /* Bordes más redondeados */
+  cursor: pointer;
+  font-size: 1.2rem; /* Texto más grande */
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem; /* Más espacio entre icono y texto */
+  margin: 0 auto;
+  transition: all 0.3s ease;
+  min-height: 60px; /* Altura mínima */
+}
+
+.restart-button:hover {
+  background: #45a049;
+  transform: translateY(-3px); /* Efecto hover más pronunciado */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.restart-button svg {
+  width: 24px; /* Icono más grande */
+  height: 24px;
+}
+
+/* Animación de entrada del modal */
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-50px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .victory-modal {
+    padding: 2rem;
+    max-width: 90vw;
+  }
+
+  .victory-modal h2 {
+    font-size: 2rem;
+  }
+
+  .victory-modal p {
+    font-size: 1.1rem;
+  }
+
+  .restart-button {
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .victory-modal {
+    padding: 1.5rem;
+  }
+
+  .victory-modal h2 {
+    font-size: 1.8rem;
+  }
+
+  .victory-modal p {
+    font-size: 1rem;
+  }
+
+  .victory-stat {
+    font-size: 1rem;
+  }
+
+  .restart-button {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
+}

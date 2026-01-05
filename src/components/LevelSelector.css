@@ -1,0 +1,107 @@
+/* Estilos para el selector de niveles - REDUCIDO */
+
+.level-selector {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.level-selector h3 {
+  color: white;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+.level-buttons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.level-button {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  min-width: 100px;
+  min-height: 70px;
+}
+
+.level-button:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.level-button.active {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.6);
+  transform: scale(1.02);
+}
+
+.level-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.level-name {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.level-size {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  font-weight: 400;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .level-selector h3 {
+    font-size: 1.1rem;
+  }
+
+  .level-buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .level-button {
+    width: 150px;
+    padding: 0.8rem 1.2rem;
+  }
+
+  .level-name {
+    font-size: 0.9rem;
+  }
+
+  .level-size {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .level-selector h3 {
+    font-size: 1rem;
+  }
+
+  .level-button {
+    width: 120px;
+    padding: 0.7rem 1rem;
+    min-height: 60px;
+  }
+
+  .level-name {
+    font-size: 0.85rem;
+  }
+}

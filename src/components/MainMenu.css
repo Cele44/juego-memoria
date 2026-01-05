@@ -1,0 +1,233 @@
+/* Estilos para el menú principal - AJUSTADO PARA UNA PANTALLA */
+
+.main-menu {
+  min-height: 100vh;
+  max-height: 100vh; /* Limitar altura */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem; /* Reducido */
+  font-family: "Inter", sans-serif;
+  overflow: hidden; /* Evitar scroll */
+}
+
+.menu-container {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  border-radius: 16px;
+  padding: 1.5rem; /* Reducido de 2rem */
+  max-width: 550px; /* Reducido de 600px */
+  width: 100%;
+  max-height: 95vh; /* Limitar altura */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  animation: menuSlideIn 0.6s ease-out;
+  overflow-y: auto; /* Solo si es necesario */
+}
+
+.menu-header {
+  margin-bottom: 1.5rem; /* Reducido de 2rem */
+}
+
+.game-title {
+  font-size: clamp(1.5rem, 3.5vw, 2.2rem); /* Reducido */
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 0.3rem; /* Reducido */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.game-subtitle {
+  font-size: 0.9rem; /* Reducido */
+  color: #666;
+  margin: 0;
+  font-weight: 400;
+}
+
+.menu-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem; /* Reducido de 2rem */
+}
+
+.game-modes {
+  display: flex;
+  gap: 1.5rem; /* Reducido de 2rem */
+  align-items: stretch;
+}
+
+.mode-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem; /* Reducido de 1rem */
+}
+
+.mode-section h2 {
+  font-size: 1.2rem; /* Reducido */
+  color: #333;
+  margin: 0;
+  font-weight: 600;
+}
+
+.mode-section p {
+  color: #666;
+  font-size: 0.85rem; /* Reducido */
+  margin: 0;
+}
+
+.level-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem; /* Reducido */
+}
+
+.level-button {
+  background: linear-gradient(135deg, #f8f9ff 0%, #e8f0ff 100%);
+  border: 2px solid #e0e7ff;
+  padding: 0.8rem; /* Reducido */
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem; /* Reducido */
+  text-align: center;
+}
+
+.level-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.2);
+  border-color: #667eea;
+}
+
+.level-icon {
+  font-size: 1.3rem; /* Reducido */
+}
+
+.level-name {
+  font-size: 0.95rem; /* Reducido */
+  font-weight: 600;
+  color: #333;
+}
+
+.level-size {
+  font-size: 0.8rem; /* Reducido */
+  color: #667eea;
+  font-weight: 500;
+}
+
+.level-pairs {
+  font-size: 0.7rem; /* Reducido */
+  color: #888;
+}
+
+.mode-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 35px; /* Reducido */
+}
+
+.mode-divider span {
+  background: #667eea;
+  color: white;
+  width: 28px; /* Reducido */
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.9rem; /* Reducido */
+}
+
+.progressive-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  color: white;
+  padding: 1.2rem; /* Reducido */
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem; /* Reducido */
+  font-size: 0.95rem; /* Reducido */
+  font-weight: 600;
+}
+
+.progressive-button:hover {
+  transform: translateY(-2px) scale(1.01);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+}
+
+.progressive-icon {
+  font-size: 1.8rem; /* Reducido */
+}
+
+.progressive-button small {
+  font-size: 0.75rem; /* Reducido */
+  opacity: 0.9;
+  font-weight: 400;
+}
+
+.game-features {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem; /* Reducido */
+  padding-top: 1rem; /* Reducido */
+  border-top: 1px solid #f0f0f0;
+}
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem; /* Reducido */
+  color: #666;
+  font-size: 0.75rem; /* Reducido */
+}
+
+.feature-icon {
+  font-size: 1.1rem; /* Reducido */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .menu-container {
+    padding: 1.2rem;
+    margin: 0.3rem;
+    max-height: 98vh;
+  }
+
+  .game-modes {
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  .mode-divider {
+    transform: rotate(90deg);
+  }
+
+  .game-features {
+    flex-wrap: wrap;
+    gap: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .menu-container {
+    padding: 1rem;
+  }
+
+  .game-title {
+    font-size: 1.4rem;
+  }
+}
